@@ -1,30 +1,32 @@
-# Guía de recursos visuales
+# Resumen Visual de Resultados
 
-Un recurso visual no es decoración. Debe ayudar a entender mejor el resultado.
+## Problema
 
-## Qué recurso elegir
+Una comunidad rural requiere comprender los resultados de producción registrados en varias fincas para identificar tendencias y apoyar la toma de decisiones.
 
-| Necesidad | Recurso recomendado |
-|---|---|
-| Comparar producción por producto | Gráfico de barras |
-| Mostrar números exactos | Tabla resumen |
-| Explicar el proceso del programa | Diagrama de flujo |
-| Evidenciar que el código funcionó | Captura de terminal |
-| Resumir problema, solución y resultado | Infografía o diapositiva |
+## Solución implementada
 
-## Requisitos del recurso visual
+Se desarrolló un programa en Python que:
 
-El gráfico o tabla debe tener:
+* Lee información desde un archivo CSV.
+* Calcula la producción total por producto.
+* Calcula la producción por finca.
+* Genera un reporte técnico automático.
+* Genera un gráfico de barras para facilitar la interpretación de los resultados.
 
-- título claro;
-- etiquetas comprensibles;
-- datos relacionados con el problema;
-- interpretación breve;
-- coherencia con el reporte generado.
+## Recurso visual utilizado
 
-## Preguntas para interpretar el gráfico
+**Gráfico de barras: Producción total por producto**
 
-1. ¿Qué producto tuvo mayor producción?
-2. ¿Qué diferencia se observa entre los productos?
-3. ¿Qué decisión podría tomar la comunidad con esa información?
-4. ¿El gráfico permite entender el resultado más rápido que solo texto?
+El gráfico permite comparar visualmente la cantidad producida de cada producto registrado en las fincas.
+
+## Interpretación
+
+* El producto con mayor producción corresponde a la barra más alta del gráfico.
+* Se observan diferencias entre los niveles de producción de los distintos productos.
+* La comunidad puede identificar cuáles productos tienen mayor rendimiento y enfocar recursos en ellos.
+* El gráfico facilita la comprensión de los resultados de forma más rápida que una tabla o un reporte de texto.
+
+## Conclusión
+
+La automatización del análisis permitió transformar los datos del archivo CSV en información útil para la toma de decisiones. El uso de recursos visuales mejora significativamente la comunicación de resultados y facilita la comprensión de la información por parte de la comunidad.
